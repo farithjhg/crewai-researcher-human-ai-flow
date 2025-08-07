@@ -1,0 +1,24 @@
+web_research_task:
+  description: >
+    Search the web for information related to the topic: "{topic}".
+    Collect key facts, insights, statistics, and recent developments from trusted sources.
+  expected_output: >
+    A 5-bullet-point list summarizing key research findings.
+  agent: web_researcher
+
+analyze_findings:
+  description: >
+    Review the collected research and generate a structured summary.
+    Focus on insights, implications, and gaps in information.
+  expected_output: >
+    A structured summary of findings in 2–3 paragraphs.
+  agent: analyst
+
+write_report:
+  description: >
+    Based on the summarized analysis, produce a markdown-formatted report.
+    Include a title, introduction, body, and conclusion.
+  expected_output: >
+    A well-formatted markdown report with headings and bullet points.
+  agent: report_writer
+  output_file: final_report.md
